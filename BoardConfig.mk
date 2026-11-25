@@ -18,6 +18,9 @@ PLATFORM_PATH := device/pantech/ef60
 # Inherit from msm8974-common
 -include device/pantech/msm8974-common/BoardConfigCommon.mk
 
+# NFC
+DEVICE_MANIFEST_FILE += device/pantech/msm8974-common/manifest-nfc-nci.xml
+
 # Assert
 TARGET_OTA_ASSERT_DEVICE := ef62l,ef60s,ef61k,ef60
 
